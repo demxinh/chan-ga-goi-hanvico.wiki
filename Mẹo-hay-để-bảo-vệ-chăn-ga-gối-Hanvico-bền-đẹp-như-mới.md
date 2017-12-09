@@ -22,6 +22,8 @@ Mặc dù Hanvico sử dụng công nghệ in và nhuộm màu hiện đại b�
 thể sử dụng hỗn hợp nước và baking soda để ngâm chăn ga và giặt thay vì dùng các hóa chất tẩy rửa mạnh.
 Với những vết bẩn quá cứng đầu có thể kéo dài thời gian ngâm lên khoảng 2 tiếng và cho thêm một chút muối kèm nước lạnh vào, đảm bảo mọi vết bẩn sẽ được giải quyết ngay tức thì.
 
+Có thể bạn quan tâm: [Những sản phẩm chăn ga gối Hanvico dòng DL kẻ caro thu hút giới trẻ](https://github.com/demxinh/chan-ga-goi-hanvico/wiki/Nh%E1%BB%AFng-s%E1%BA%A3n-ph%E1%BA%A9m-ch%C4%83n-ga-g%E1%BB%91i-Hanvico-d%C3%B2ng-DL-k%E1%BA%BB-caro-thu-h%C3%BAt-gi%E1%BB%9Bi-tr%E1%BA%BB)
+
 ## Phơi chăn ga gối Hanvico ở những điều kiện nhiệt độ thích hợp nhất
 
 Điều tối kỵ nhất trong khâu làm sạch chăn ga gối Hanvico là không được phép phơi sản phẩm dưới ánh nắng mặt trời một cách trực tiếp vì chúng sẽ làm mất màu nguyên bản và khiến tuổi thọ các sợi vải bị giảm sút nghiêm trọng.
